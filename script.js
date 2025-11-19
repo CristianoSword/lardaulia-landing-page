@@ -1,3 +1,8 @@
+/**
+ * Lardaulia Landing Page - Main JavaScript
+ * Handles mobile navigation and image carousel functionality
+ */
+
 document.addEventListener('DOMContentLoaded', () => {
     console.log('Lardaulia landing page loaded.');
 
