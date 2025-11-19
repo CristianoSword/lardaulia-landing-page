@@ -6,6 +6,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     console.log('Lardaulia landing page loaded.');
 
+
     // Mobile Menu Toggle
     const mobileBtn = document.querySelector('.mobile-menu-toggle');
     const navLinks = document.querySelector('.nav-links');
@@ -16,6 +17,17 @@ document.addEventListener('DOMContentLoaded', () => {
             mobileBtn.classList.toggle('active');
         });
     }
+
+    // Smooth scroll for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
 
     // Carousel Logic
     const track = document.querySelector('.carousel-track');
