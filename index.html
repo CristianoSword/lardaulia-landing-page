@@ -7,6 +7,7 @@
     <title>Lardaulia - Epic JRPG Adventure</title>
     <meta name="description"
         content="Embark on an epic isekai adventure in Lardaulia. Explore a magical world, collect powerful characters, and master elemental combat. Available now on Steam.">
+    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@700;900&display=swap"
@@ -14,7 +15,135 @@
 </head>
 
 <body>
-    <h1>Lardaulia</h1>
+    <header id="main-header">
+        <nav>
+            <div class="logo">LARDAULIA</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#community">Community</a></li>
+            </ul>
+            <a href="#" class="cta-button small">Buy Now</a>
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Enter the World of <span class="highlight">Lardaulia</span></h1>
+                <p>Awaken in a magical realm filled with ancient mysteries, powerful allies, and epic adventures. Your
+                    isekai journey begins now.</p>
+                <div class="cta-group">
+                    <a href="#" class="cta-button primary">Play Free</a>
+                    <a href="#" class="cta-button secondary">Wishlist on Steam</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 13l5 5 5-5M7 6l5 5 5-5" />
+                </svg>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2>A World of <span class="highlight">Magic</span></h2>
+                        <p>Lardaulia is an epic open-world JRPG where you've been transported to a vibrant fantasy
+                            realm.
+                            Discover ancient civilizations, forge bonds with unique characters, and master the elemental
+                            arts
+                            to save this magical world from darkness.</p>
+                        <p>Collect powerful characters, each with unique abilities and stories. Build your perfect team,
+                            explore breathtaking landscapes, and uncover the mysteries of Lardaulia.</p>
+                        <ul class="feature-list">
+                            <li>✨ Gacha Character Collection</li>
+                            <li>⚔️ Real-Time Elemental Combat</li>
+                            <li>🗺️ Vast Open World Exploration</li>
+                            <li>📖 Epic Story Chapters</li>
+                        </ul>
+                    </div>
+                    <div class="about-image">
+                        <img src="assets/about_img.png" alt="Lardaulia Character">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <div class="container">
+                <h2>Magical <span class="highlight">Adventures</span></h2>
+                <div class="carousel">
+                    <button class="carousel-btn prev">&#10094;</button>
+                    <div class="carousel-track">
+                        <div class="carousel-slide">
+                            <img src="assets/gallery_combat.png" alt="Elemental Combat">
+                            <div class="carousel-caption">
+                                <h3>Elemental Combat</h3>
+                                <p>Master powerful elemental reactions in dynamic real-time battles.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/gallery_trade.png" alt="Story Moments">
+                            <div class="carousel-caption">
+                                <h3>Epic Story</h3>
+                                <p>Experience a captivating narrative with unforgettable characters.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="assets/gallery_explore.png" alt="Open World">
+                            <div class="carousel-caption">
+                                <h3>Open World</h3>
+                                <p>Explore a vast magical realm filled with secrets and wonders.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-btn next">&#10095;</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="community">
+            <div class="container">
+                <div class="community-box">
+                    <h2>Join the <span class="highlight">Adventure</span></h2>
+                    <p>Connect with fellow travelers, share your journey, and get the latest updates from Lardaulia.</p>
+                    <div class="cta-group">
+                        <a href="#" class="cta-button primary">Join Discord</a>
+                        <a href="#" class="cta-button secondary">Follow on Twitter</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">LARDAULIA</div>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Press Kit</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lardaulia Team. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
