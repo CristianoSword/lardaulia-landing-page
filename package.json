@@ -1,0 +1,12 @@
+{
+  "name": "lardaulia-landing",
+  "version": "1.0.0",
+  "description": "Landing page for Lardaulia JRPG game",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'Open index.html in your browser'"
+  },
+  "keywords": ["game", "landing-page", "jrpg", "isekai"],
+  "author": "Lardaulia Team",
+  "license": "MIT"
+}
