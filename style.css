@@ -1,10 +1,10 @@
 :root {
-    --bg-color: #001845;
-    --text-color: #e8f4f8;
-    --primary-color: #00d9ff;
-    --secondary-color: #ff6b35;
-    --accent-color: #4ecdc4;
-    --dark-surface: #002855;
+    --bg-color: #1a2332;
+    --text-color: #f5f0e8;
+    --primary-color: #ffd700;
+    --secondary-color: #4a9d5f;
+    --accent-color: #5eb3d6;
+    --dark-surface: #2a3342;
     --font-main: 'Inter', sans-serif;
     --font-display: 'Outfit', sans-serif;
     --transition-speed: 0.3s;
